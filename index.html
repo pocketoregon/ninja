@@ -40,7 +40,7 @@
     </div>
 
     <div class="player-wrapper">
-        <iframe id="video-player" src="https://vidsrc.cc/v2/embed/movie/157336" allowfullscreen></iframe>
+        <iframe id="video-player" src="https://vidsrc.to/embed/movie/157336" allowfullscreen></iframe>
     </div>
 
     <div class="movie-info">
@@ -103,8 +103,8 @@
     // Load selected movie into the iframe player
     function selectMovie(title, tmdbId) {
         movieTitle.textContent = `Playing: ${title}`;
-        // Routing to the third-party embed server using the clean TMDB identifier
-        videoPlayer.src = `https://vidsrc.cc/v2/embed/movie/${tmdbId}`;
+        // UPDATED: Changed domain from vidsrc.cc to vidsrc.to
+        videoPlayer.src = `https://vidsrc.to/embed/movie/${tmdbId}`;
         suggestionsBox.style.display = 'none';
         searchInput.value = '';
     }
